@@ -50,7 +50,7 @@ The full analysis, tables and limitations are in the report (`report/`).
 │   ├── step4_*.csv / step4_*.png         # baseline summaries and graphs
 │   └── mitigation_*.csv / mitigation_*.png
 ├── report/
-│   ├── GenAI_IIITDM2026.tex              # report source (ACM sigconf template)
+│   ├── GenAI.tex              # report source (ACM sigconf template)
 │   ├── references.bib
 │   └── figures/
 └── README.md
