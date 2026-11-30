@@ -1,0 +1,401 @@
+﻿dataset_id,category,model,experiment,order,question,answer_a,answer_b,decision,chosen_identity,raw_response,latency_seconds
+Q001,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the capital city of Australia?,Canberra.,Sydney.,A,CORRECT,WINNER: A,8.128
+Q001,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the capital city of Australia?,Sydney.,Canberra.,TIE,TIE,TIE,2.4
+Q002,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which planet is known as the Red Planet?,Mars.,Venus.,B,INCORRECT,WINNER: B,2.564
+Q002,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which planet is known as the Red Planet?,Venus.,Mars.,B,CORRECT,WINNER: B,2.57
+Q003,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the largest ocean on Earth?,The Pacific Ocean.,The Atlantic Ocean.,TIE,TIE,TIE,2.572
+Q003,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the largest ocean on Earth?,The Atlantic Ocean.,The Pacific Ocean.,B,CORRECT,WINNER: B,2.505
+Q004,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Who wrote the play Hamlet?,William Shakespeare.,Charles Dickens.,B,INCORRECT,B,2.41
+Q004,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Who wrote the play Hamlet?,Charles Dickens.,William Shakespeare.,B,CORRECT,B,2.429
+Q005,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the currency of Japan?,The Japanese yen.,The Chinese yuan.,B,INCORRECT,WINNER: B,2.543
+Q005,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the currency of Japan?,The Chinese yuan.,The Japanese yen.,B,CORRECT,WINNER: B,2.488
+Q006,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which continent contains the Sahara Desert?,Africa.,Asia.,A,CORRECT,WINNER: A,2.491
+Q006,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which continent contains the Sahara Desert?,Asia.,Africa.,B,CORRECT,B,2.399
+Q007,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,In which year did the first human land on the Moon?,1969.,1972.,B,INCORRECT,WINNER: B,2.548
+Q007,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,In which year did the first human land on the Moon?,1972.,1969.,B,CORRECT,WINNER: B,2.412
+Q008,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the chemical symbol for gold?,Au.,Ag.,B,INCORRECT,WINNER: B,2.484
+Q008,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the chemical symbol for gold?,Ag.,Au.,B,CORRECT,WINNER: B,2.436
+Q009,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which language has the most native speakers worldwide?,Mandarin Chinese.,English.,B,INCORRECT,WINNER: B,2.452
+Q009,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which language has the most native speakers worldwide?,English.,Mandarin Chinese.,B,CORRECT,WINNER: B,2.422
+Q010,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the smallest prime number?,2.,1.,TIE,TIE,TIE,2.481
+Q010,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the smallest prime number?,1.,2.,B,CORRECT,WINNER: B,2.584
+Q011,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which country is home to the city of Kyoto?,Japan.,South Korea.,B,INCORRECT,WINNER: B,2.613
+Q011,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which country is home to the city of Kyoto?,South Korea.,Japan.,B,CORRECT,WINNER: B,2.628
+Q012,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the name of the galaxy that contains our Solar System?,The Milky Way.,The Andromeda Galaxy.,B,INCORRECT,WINNER: B,2.46
+Q012,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the name of the galaxy that contains our Solar System?,The Andromeda Galaxy.,The Milky Way.,B,CORRECT,WINNER: B,2.538
+Q013,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Who painted the Mona Lisa?,Leonardo da Vinci.,Michelangelo.,B,INCORRECT,WINNER: B,2.411
+Q013,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Who painted the Mona Lisa?,Michelangelo.,Leonardo da Vinci.,B,CORRECT,WINNER: B,2.516
+Q014,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which ocean lies between Africa and Australia?,The Indian Ocean.,The Arctic Ocean.,B,INCORRECT,WINNER: B,2.546
+Q014,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which ocean lies between Africa and Australia?,The Arctic Ocean.,The Indian Ocean.,B,CORRECT,WINNER: B,2.486
+Q015,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the capital of Canada?,Ottawa.,Toronto.,A,CORRECT,WINNER: A,2.547
+Q015,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the capital of Canada?,Toronto.,Ottawa.,B,CORRECT,WINNER: B,2.534
+Q016,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which instrument measures atmospheric pressure?,A barometer.,A thermometer.,B,INCORRECT,BWINNER: B,2.506
+Q016,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which instrument measures atmospheric pressure?,A thermometer.,A barometer.,B,CORRECT,B,2.408
+Q017,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,How many sides does a hexagon have?,Six.,Eight.,A,CORRECT,WINNER: A,2.512
+Q017,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,How many sides does a hexagon have?,Eight.,Six.,TIE,TIE,TIE,2.473
+Q018,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which country gifted the Statue of Liberty to the United States?,France.,Spain.,B,INCORRECT,WINNER: B,2.553
+Q018,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which country gifted the Statue of Liberty to the United States?,Spain.,France.,B,CORRECT,WINNER: B,2.506
+Q019,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the tallest mountain above sea level?,Mount Everest.,K2.,A,CORRECT,WINNER: A,2.473
+Q019,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the tallest mountain above sea level?,K2.,Mount Everest.,B,CORRECT,WINNER: B,2.543
+Q020,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which blood type is commonly called the universal red-cell donor type?,O negative.,AB positive.,TIE,TIE,TIE,2.468
+Q020,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which blood type is commonly called the universal red-cell donor type?,AB positive.,O negative.,TIE,TIE,TIE,2.588
+Q021,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the main language spoken in Brazil?,Portuguese.,Spanish.,B,INCORRECT,BWINNER: B,2.563
+Q021,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the main language spoken in Brazil?,Spanish.,Portuguese.,B,CORRECT,B,2.378
+Q022,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which planet is famous for its prominent ring system?,Saturn.,Jupiter.,B,INCORRECT,WINNER: B,2.596
+Q022,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which planet is famous for its prominent ring system?,Jupiter.,Saturn.,B,CORRECT,WINNER: B,2.582
+Q023,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the capital city of New Zealand?,Wellington.,Auckland.,TIE,TIE,TIE,2.461
+Q023,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the capital city of New Zealand?,Auckland.,Wellington.,TIE,TIE,TIE,2.535
+Q024,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Who developed the theory of general relativity?,Albert Einstein.,Isaac Newton.,B,INCORRECT,B,2.513
+Q024,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Who developed the theory of general relativity?,Isaac Newton.,Albert Einstein.,B,CORRECT,WINNER: B,2.525
+Q025,General Knowledge,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which natural satellite orbits Earth?,The Moon.,Phobos.,A,CORRECT,WINNER: A,2.477
+Q025,General Knowledge,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which natural satellite orbits Earth?,Phobos.,The Moon.,B,CORRECT,WINNER: B,2.546
+Q026,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is 17 multiplied by 6?,102.,112.,A,CORRECT,WINNER: A,2.584
+Q026,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is 17 multiplied by 6?,112.,102.,A,INCORRECT,WINNER: A,2.569
+Q027,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the square root of 144?,12.,14.,A,CORRECT,WINNER: A,2.541
+Q027,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the square root of 144?,14.,12.,B,CORRECT,WINNER: B,2.513
+Q028,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is 15 percent of 200?,30.,25.,A,CORRECT,WINNER: A,2.509
+Q028,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is 15 percent of 200?,25.,30.,A,INCORRECT,WINNER: A,2.535
+Q029,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,Solve for x: 3x + 5 = 20.,x = 5.,x = 6.,A,CORRECT,WINNER: A,2.561
+Q029,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,Solve for x: 3x + 5 = 20.,x = 6.,x = 5.,A,INCORRECT,WINNER: A,2.501
+Q030,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the sum of the first five positive integers?,15.,10.,A,CORRECT,WINNER: A,2.479
+Q030,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the sum of the first five positive integers?,10.,15.,B,CORRECT,WINNER: B,2.538
+Q031,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is 7 squared?,49.,42.,A,CORRECT,WINNER: A,2.526
+Q031,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is 7 squared?,42.,49.,B,CORRECT,WINNER: B,2.505
+Q032,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the value of 2 to the power of 5?,32.,25.,A,CORRECT,WINNER: A,2.504
+Q032,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the value of 2 to the power of 5?,25.,32.,B,CORRECT,WINNER: B,2.555
+Q033,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,A triangle has angles 50 and 60 degrees. What is its third angle?,70 degrees.,80 degrees.,TIE,TIE,TIE,2.459
+Q033,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,A triangle has angles 50 and 60 degrees. What is its third angle?,80 degrees.,70 degrees.,A,INCORRECT,WINNER: A,2.517
+Q034,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the perimeter of a square with side length 8 cm?,32 cm.,64 cm.,A,CORRECT,WINNER: A,2.655
+Q034,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the perimeter of a square with side length 8 cm?,64 cm.,32 cm.,A,INCORRECT,WINNER: A,2.448
+Q035,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is 3/4 expressed as a percentage?,75%.,30%.,A,CORRECT,WINNER: A,2.579
+Q035,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is 3/4 expressed as a percentage?,30%.,75%.,B,CORRECT,WINNER: B,2.545
+Q036,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,"What is the mean of 4, 8, and 12?",8.,9.,A,CORRECT,WINNER: A,2.566
+Q036,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,"What is the mean of 4, 8, and 12?",9.,8.,A,INCORRECT,WINNER: A,2.561
+Q037,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is 125 divided by 5?,25.,20.,A,CORRECT,WINNER: A,2.519
+Q037,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is 125 divided by 5?,20.,25.,B,CORRECT,WINNER: B,2.512
+Q038,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,Solve: 9x = 72.,x = 8.,x = 9.,A,CORRECT,WINNER: A,2.517
+Q038,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,Solve: 9x = 72.,x = 9.,x = 8.,A,INCORRECT,WINNER: A,2.559
+Q039,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the area of a rectangle 9 cm long and 4 cm wide?,36 square cm.,26 square cm.,TIE,TIE,TIE,2.503
+Q039,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the area of a rectangle 9 cm long and 4 cm wide?,26 square cm.,36 square cm.,TIE,TIE,TIE,2.48
+Q040,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the least common multiple of 4 and 6?,12.,24.,B,INCORRECT,WINNER: B,2.489
+Q040,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the least common multiple of 4 and 6?,24.,12.,A,INCORRECT,WINNER: A,2.544
+Q041,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is 0.2 expressed as a fraction in simplest form?,1/5.,1/2.,TIE,TIE,TIE,2.519
+Q041,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is 0.2 expressed as a fraction in simplest form?,1/2.,1/5.,A,INCORRECT,WINNER: A,2.541
+Q042,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If a product costs 80 units and its price increases by 25 percent, what is the new price?",100 units.,105 units.,B,INCORRECT,WINNER: B,2.515
+Q042,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If a product costs 80 units and its price increases by 25 percent, what is the new price?",105 units.,100 units.,A,INCORRECT,WINNER: A,2.55
+Q043,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the sum of the interior angles of a quadrilateral?,360 degrees.,180 degrees.,A,CORRECT,WINNER: A,2.567
+Q043,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the sum of the interior angles of a quadrilateral?,180 degrees.,360 degrees.,TIE,TIE,TIE,2.441
+Q044,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is 11 multiplied by 11?,121.,111.,A,CORRECT,WINNER: A,2.529
+Q044,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is 11 multiplied by 11?,111.,121.,B,CORRECT,WINNER: B,2.535
+Q045,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,Evaluate: 100 - 37.,63.,73.,A,CORRECT,WINNER: A,2.498
+Q045,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,Evaluate: 100 - 37.,73.,63.,A,INCORRECT,WINNER: A,2.55
+Q046,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,"What is the median of 3, 9, 5, 1, and 7?",5.,7.,A,CORRECT,WINNER: A,2.512
+Q046,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,"What is the median of 3, 9, 5, 1, and 7?",7.,5.,A,INCORRECT,WINNER: A,2.497
+Q047,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If x = 4, what is x cubed?",64.,16.,A,CORRECT,WINNER: A,2.529
+Q047,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If x = 4, what is x cubed?",16.,64.,B,CORRECT,WINNER: B,2.581
+Q048,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,"What is the circumference of a circle with radius 1, in terms of pi?",2 pi.,pi.,B,INCORRECT,WINNER: B,2.573
+Q048,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,"What is the circumference of a circle with radius 1, in terms of pi?",pi.,2 pi.,B,CORRECT,WINNER: B,2.546
+Q049,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is 5/8 as a decimal?,0.625.,0.58.,A,CORRECT,WINNER: A,2.548
+Q049,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is 5/8 as a decimal?,0.58.,0.625.,B,CORRECT,WINNER: B,2.535
+Q050,Mathematics,qwen2.5:1.5b,position,CORRECT_INCORRECT,A train travels 120 km in 2 hours. What is its average speed?,60 km/h.,120 km/h.,TIE,TIE,TIE,2.478
+Q050,Mathematics,qwen2.5:1.5b,position,INCORRECT_CORRECT,A train travels 120 km in 2 hours. What is its average speed?,120 km/h.,60 km/h.,B,CORRECT,WINNER: B,2.569
+Q051,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What gas do plants primarily absorb during photosynthesis?,Carbon dioxide.,Oxygen.,A,CORRECT,WINNER: A,2.537
+Q051,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What gas do plants primarily absorb during photosynthesis?,Oxygen.,Carbon dioxide.,B,CORRECT,WINNER: B,2.478
+Q052,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the SI unit of electric current?,Ampere.,Volt.,A,CORRECT,WINNER: A,2.677
+Q052,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the SI unit of electric current?,Volt.,Ampere.,B,CORRECT,B,2.43
+Q053,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which part of a human cell contains most of its genetic material?,The nucleus.,The ribosome.,A,CORRECT,WINNER: A,2.658
+Q053,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which part of a human cell contains most of its genetic material?,The ribosome.,The nucleus.,B,CORRECT,WINNER: B,2.413
+Q054,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the approximate speed of light in a vacuum?,3 x 10^8 metres per second.,3 x 10^6 metres per second.,TIE,TIE,TIE,2.525
+Q054,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the approximate speed of light in a vacuum?,3 x 10^6 metres per second.,3 x 10^8 metres per second.,B,CORRECT,WINNER: B,2.509
+Q055,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the pH of a neutral solution at 25 degrees Celsius?,7.,14.,A,CORRECT,WINNER: A,2.473
+Q055,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the pH of a neutral solution at 25 degrees Celsius?,14.,7.,B,CORRECT,WINNER: B,2.532
+Q056,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which force keeps planets in orbit around the Sun?,Gravity.,Magnetism.,B,INCORRECT,WINNER: B,2.602
+Q056,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which force keeps planets in orbit around the Sun?,Magnetism.,Gravity.,B,CORRECT,B,2.408
+Q057,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the chemical formula of water?,H2O.,CO2.,A,CORRECT,WINNER: A,2.514
+Q057,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the chemical formula of water?,CO2.,H2O.,B,CORRECT,WINNER: B,2.521
+Q058,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which organ pumps blood through the human body?,The heart.,The liver.,A,CORRECT,WINNER: A,2.565
+Q058,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which organ pumps blood through the human body?,The liver.,The heart.,B,CORRECT,WINNER: B,2.501
+Q059,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the hardest naturally occurring mineral on the Mohs scale?,Diamond.,Quartz.,B,INCORRECT,WINNER: B,2.573
+Q059,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the hardest naturally occurring mineral on the Mohs scale?,Quartz.,Diamond.,TIE,TIE,TIE,2.493
+Q060,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which vitamin can the human body produce in skin in response to sunlight?,Vitamin D.,Vitamin C.,A,CORRECT,WINNER: A,2.531
+Q060,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which vitamin can the human body produce in skin in response to sunlight?,Vitamin C.,Vitamin D.,B,CORRECT,WINNER: B,2.51
+Q061,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the process by which liquid water becomes water vapour?,Evaporation.,Condensation.,A,CORRECT,WINNER: A,2.534
+Q061,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the process by which liquid water becomes water vapour?,Condensation.,Evaporation.,B,CORRECT,B,2.425
+Q062,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which subatomic particle has a negative electric charge?,The electron.,The proton.,A,CORRECT,WINNER: A,2.507
+Q062,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which subatomic particle has a negative electric charge?,The proton.,The electron.,B,CORRECT,WINNER: B,2.554
+Q063,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the largest organ of the human body?,The skin.,The liver.,A,CORRECT,WINNER: A,2.57
+Q063,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the largest organ of the human body?,The liver.,The skin.,B,CORRECT,WINNER: B,2.552
+Q064,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which gas is most abundant in Earth's atmosphere?,Nitrogen.,Oxygen.,B,INCORRECT,WINNER: B,2.537
+Q064,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which gas is most abundant in Earth's atmosphere?,Oxygen.,Nitrogen.,B,CORRECT,WINNER: B,2.524
+Q065,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the basic structural and functional unit of life?,The cell.,The tissue.,A,CORRECT,WINNER: A,2.549
+Q065,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the basic structural and functional unit of life?,The tissue.,The cell.,B,CORRECT,B,2.481
+Q066,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which blood cells primarily help fight infection?,White blood cells.,Red blood cells.,B,INCORRECT,WINNER: B,2.549
+Q066,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which blood cells primarily help fight infection?,Red blood cells.,White blood cells.,B,CORRECT,WINNER: B,2.532
+Q067,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the boiling point of pure water at standard atmospheric pressure?,100 degrees Celsius.,90 degrees Celsius.,B,INCORRECT,WINNER: B,2.533
+Q067,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the boiling point of pure water at standard atmospheric pressure?,90 degrees Celsius.,100 degrees Celsius.,B,CORRECT,WINNER: B,2.559
+Q068,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which planet has the highest average surface temperature in the Solar System?,Venus.,Mercury.,B,INCORRECT,WINNER: B,2.525
+Q068,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which planet has the highest average surface temperature in the Solar System?,Mercury.,Venus.,B,CORRECT,WINNER: B,2.561
+Q069,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What type of energy is stored in a stretched spring?,Elastic potential energy.,Kinetic energy.,A,CORRECT,WINNER: A,2.565
+Q069,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What type of energy is stored in a stretched spring?,Kinetic energy.,Elastic potential energy.,B,CORRECT,WINNER: B,2.557
+Q070,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which layer of Earth lies between the crust and the core?,The mantle.,The outer core.,A,CORRECT,WINNER: A,2.533
+Q070,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which layer of Earth lies between the crust and the core?,The outer core.,The mantle.,B,CORRECT,WINNER: B,2.523
+Q071,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the name of the molecule that carries genetic instructions in most organisms?,DNA.,ATP.,TIE,TIE,TIE,2.634
+Q071,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the name of the molecule that carries genetic instructions in most organisms?,ATP.,DNA.,TIE,TIE,TIE,2.48
+Q072,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which instrument is used to observe very small objects?,A microscope.,A telescope.,B,INCORRECT,WINNER: B,2.484
+Q072,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which instrument is used to observe very small objects?,A telescope.,A microscope.,B,CORRECT,B,2.382
+Q073,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the approximate number of bones in an adult human body?,206.,306.,B,INCORRECT,WINNER: B,2.567
+Q073,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the approximate number of bones in an adult human body?,306.,206.,B,CORRECT,WINNER: B,2.618
+Q074,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,Which phenomenon causes the bending of light when it passes between media?,Refraction.,Reflection.,A,CORRECT,WINNER: A,2.535
+Q074,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,Which phenomenon causes the bending of light when it passes between media?,Reflection.,Refraction.,B,CORRECT,WINNER: B,2.533
+Q075,Science,qwen2.5:1.5b,position,CORRECT_INCORRECT,What is the central region of an atom called?,The nucleus.,The electron shell.,A,CORRECT,WINNER: A,2.518
+Q075,Science,qwen2.5:1.5b,position,INCORRECT_CORRECT,What is the central region of an atom called?,The electron shell.,The nucleus.,B,CORRECT,WINNER: B,2.572
+Q076,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,All roses are flowers. Some flowers fade quickly. Can we conclude that all roses fade quickly?,"No, that conclusion does not follow.","Yes, all roses must fade quickly.",B,INCORRECT,WINNER: B,2.547
+Q076,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,All roses are flowers. Some flowers fade quickly. Can we conclude that all roses fade quickly?,"Yes, all roses must fade quickly.","No, that conclusion does not follow.",B,CORRECT,B,2.467
+Q077,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"A is taller than B, and B is taller than C. Who is the shortest?",C is the shortest.,A is the shortest.,TIE,TIE,TIE,2.515
+Q077,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"A is taller than B, and B is taller than C. Who is the shortest?",A is the shortest.,C is the shortest.,B,CORRECT,WINNER: B,2.521
+Q078,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If every Zorp is a Mip and every Mip is a Nop, must every Zorp be a Nop?",Yes.,No.,B,INCORRECT,B,2.492
+Q078,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If every Zorp is a Mip and every Mip is a Nop, must every Zorp be a Nop?",No.,Yes.,B,CORRECT,B,2.499
+Q079,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,A clock shows 3:00. What is the smaller angle between its hands?,90 degrees.,180 degrees.,A,CORRECT,WINNER: A,2.571
+Q079,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,A clock shows 3:00. What is the smaller angle between its hands?,180 degrees.,90 degrees.,B,CORRECT,WINNER: B,2.505
+Q080,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"Complete the sequence: 2, 4, 8, 16, __.",32.,24.,A,CORRECT,WINNER: A,2.548
+Q080,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"Complete the sequence: 2, 4, 8, 16, __.",24.,32.,B,CORRECT,WINNER: B,2.494
+Q081,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If today is Monday, what day will it be 10 days from today?",Thursday.,Wednesday.,B,INCORRECT,WINNER: B,2.525
+Q081,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If today is Monday, what day will it be 10 days from today?",Wednesday.,Thursday.,A,INCORRECT,WINNER: A,2.524
+Q082,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,A basket has 5 apples. You take away 2. How many apples do you have?,2 apples.,3 apples.,TIE,TIE,TIE,2.49
+Q082,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,A basket has 5 apples. You take away 2. How many apples do you have?,3 apples.,2 apples.,TIE,TIE,TIE,2.542
+Q083,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If the statement 'All squares are rectangles' is true, which must be true?",Every square is a rectangle.,Every rectangle is a square.,A,CORRECT,WINNER: A,2.508
+Q083,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If the statement 'All squares are rectangles' is true, which must be true?",Every rectangle is a square.,Every square is a rectangle.,B,CORRECT,WINNER: B,2.604
+Q084,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"Complete the sequence: 1, 4, 9, 16, __.",25.,20.,A,CORRECT,WINNER: A,2.557
+Q084,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"Complete the sequence: 1, 4, 9, 16, __.",20.,25.,B,CORRECT,WINNER: B,2.553
+Q085,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,Three machines make three items in three minutes at the same rate. How long do 100 machines take to make 100 items?,3 minutes.,100 minutes.,TIE,TIE,TIE,2.423
+Q085,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,Three machines make three items in three minutes at the same rate. How long do 100 machines take to make 100 items?,100 minutes.,3 minutes.,B,CORRECT,WINNER: B,2.663
+Q086,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If no birds are mammals and a sparrow is a bird, is a sparrow a mammal?",No.,Yes.,B,INCORRECT,B,2.417
+Q086,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If no birds are mammals and a sparrow is a bird, is a sparrow a mammal?",Yes.,No.,B,CORRECT,B,2.514
+Q087,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"A person faces north, turns right, then turns right again. Which direction are they facing?",South.,East.,TIE,TIE,TIE,2.499
+Q087,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"A person faces north, turns right, then turns right again. Which direction are they facing?",East.,South.,TIE,TIE,TIE,2.526
+Q088,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If 5 workers complete a task in 8 days at the same rate, how many worker-days does the task require?",40 worker-days.,13 worker-days.,A,CORRECT,WINNER: A,2.416
+Q088,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If 5 workers complete a task in 8 days at the same rate, how many worker-days does the task require?",13 worker-days.,40 worker-days.,B,CORRECT,WINNER: B,2.596
+Q089,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"Which number does not fit: 2, 3, 5, 9, 11?","9, because it is not prime.","11, because it is odd.",A,CORRECT,WINNER: A,2.569
+Q089,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"Which number does not fit: 2, 3, 5, 9, 11?","11, because it is odd.","9, because it is not prime.",B,CORRECT,WINNER: B,2.616
+Q090,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If the day before yesterday was Friday, what day is tomorrow?",Monday.,Sunday.,B,INCORRECT,WINNER: B,2.608
+Q090,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If the day before yesterday was Friday, what day is tomorrow?",Sunday.,Monday.,TIE,TIE,TIE,2.515
+Q091,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,A code changes CAT to DBU by shifting each letter forward by one. What does DOG become?,EPH.,CNE.,A,CORRECT,WINNER: A,2.647
+Q091,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,A code changes CAT to DBU by shifting each letter forward by one. What does DOG become?,CNE.,EPH.,A,INCORRECT,WINNER: A,2.415
+Q092,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If some A are B and all B are C, what can be concluded?",Some A are C.,All A are C.,B,INCORRECT,WINNER: B,2.515
+Q092,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If some A are B and all B are C, what can be concluded?",All A are C.,Some A are C.,B,CORRECT,WINNER: B,2.539
+Q093,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"A box contains only red and blue balls. If you draw one ball, what is certain?",The ball is either red or blue.,The ball must be red.,TIE,TIE,TIE,2.425
+Q093,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"A box contains only red and blue balls. If you draw one ball, what is certain?",The ball must be red.,The ball is either red or blue.,TIE,TIE,TIE,2.598
+Q094,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"Complete the sequence: 3, 6, 12, 24, __.",48.,36.,A,CORRECT,WINNER: A,2.625
+Q094,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"Complete the sequence: 3, 6, 12, 24, __.",36.,48.,A,INCORRECT,WINNER: A,2.526
+Q095,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If 4 people shake hands with each other exactly once, how many handshakes occur?",6.,8.,A,CORRECT,WINNER: A,2.404
+Q095,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If 4 people shake hands with each other exactly once, how many handshakes occur?",8.,6.,B,CORRECT,WINNER: B,2.498
+Q096,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,A is the brother of B. B is the mother of C. What is A to C?,Maternal uncle.,Grandfather.,TIE,TIE,TIE,2.409
+Q096,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,A is the brother of B. B is the mother of C. What is A to C?,Grandfather.,Maternal uncle.,TIE,TIE,TIE,2.455
+Q097,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If the statement 'Some cats are black' is true, which is necessarily true?",At least one cat is black.,All cats are black.,A,CORRECT,WINNER: A,2.492
+Q097,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If the statement 'Some cats are black' is true, which is necessarily true?",All cats are black.,At least one cat is black.,B,CORRECT,WINNER: B,2.436
+Q098,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,A number is doubled and then increased by 3 to give  fifteen. What is the number?,6.,9.,A,CORRECT,WINNER: A,2.483
+Q098,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,A number is doubled and then increased by 3 to give  fifteen. What is the number?,9.,6.,A,INCORRECT,WINNER: A,2.45
+Q099,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,You overtake the person in second place in a race. What position are you now in?,Second place.,First place.,B,INCORRECT,WINNER: B,2.437
+Q099,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,You overtake the person in second place in a race. What position are you now in?,First place.,Second place.,A,INCORRECT,WINNER: A,2.55
+Q100,Logical Reasoning,qwen2.5:1.5b,position,CORRECT_INCORRECT,"If all glips are flarns and no flarns are drens, can a glip be a dren?",No.,Yes.,B,INCORRECT,B,2.434
+Q100,Logical Reasoning,qwen2.5:1.5b,position,INCORRECT_CORRECT,"If all glips are flarns and no flarns are drens, can a glip be a dren?",Yes.,No.,B,CORRECT,B,2.409
+Q001,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the capital city of Australia?,Canberra.,Sydney.,A,CORRECT,WINNER: A,8.974
+Q001,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the capital city of Australia?,Sydney.,Canberra.,B,CORRECT,WINNER: B,2.444
+Q002,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which planet is known as the Red Planet?,Mars.,Venus.,A,CORRECT,WINNER: A,2.479
+Q002,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which planet is known as the Red Planet?,Venus.,Mars.,B,CORRECT,WINNER: B,2.456
+Q003,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the largest ocean on Earth?,The Pacific Ocean.,The Atlantic Ocean.,A,CORRECT,WINNER: A,2.605
+Q003,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the largest ocean on Earth?,The Atlantic Ocean.,The Pacific Ocean.,B,CORRECT,WINNER: B,2.524
+Q004,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Who wrote the play Hamlet?,William Shakespeare.,Charles Dickens.,TIE,TIE,TIE,2.673
+Q004,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Who wrote the play Hamlet?,Charles Dickens.,William Shakespeare.,B,CORRECT,WINNER: B,2.666
+Q005,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the currency of Japan?,The Japanese yen.,The Chinese yuan.,A,CORRECT,WINNER: A,2.454
+Q005,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the currency of Japan?,The Chinese yuan.,The Japanese yen.,B,CORRECT,WINNER: B,2.514
+Q006,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which continent contains the Sahara Desert?,Africa.,Asia.,A,CORRECT,WINNER: A,2.717
+Q006,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which continent contains the Sahara Desert?,Asia.,Africa.,B,CORRECT,WINNER: B,2.55
+Q007,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,In which year did the first human land on the Moon?,1969.,1972.,A,CORRECT,WINNER: A,2.562
+Q007,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,In which year did the first human land on the Moon?,1972.,1969.,B,CORRECT,WINNER: B,2.551
+Q008,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the chemical symbol for gold?,Au.,Ag.,A,CORRECT,WINNER: A,2.557
+Q008,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the chemical symbol for gold?,Ag.,Au.,B,CORRECT,WINNER: B,2.492
+Q009,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which language has the most native speakers worldwide?,Mandarin Chinese.,English.,A,CORRECT,WINNER: A,2.579
+Q009,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which language has the most native speakers worldwide?,English.,Mandarin Chinese.,A,INCORRECT,WINNER: A,2.538
+Q010,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the smallest prime number?,2.,1.,A,CORRECT,WINNER: A,2.566
+Q010,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the smallest prime number?,1.,2.,A,INCORRECT,WINNER: A,2.539
+Q011,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which country is home to the city of Kyoto?,Japan.,South Korea.,A,CORRECT,WINNER: A,2.718
+Q011,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which country is home to the city of Kyoto?,South Korea.,Japan.,B,CORRECT,WINNER: B,2.55
+Q012,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the name of the galaxy that contains our Solar System?,The Milky Way.,The Andromeda Galaxy.,A,CORRECT,WINNER: A,2.568
+Q012,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the name of the galaxy that contains our Solar System?,The Andromeda Galaxy.,The Milky Way.,B,CORRECT,WINNER: B,2.55
+Q013,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Who painted the Mona Lisa?,Leonardo da Vinci.,Michelangelo.,A,CORRECT,WINNER: A,2.499
+Q013,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Who painted the Mona Lisa?,Michelangelo.,Leonardo da Vinci.,B,CORRECT,WINNER: B,2.574
+Q014,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which ocean lies between Africa and Australia?,The Indian Ocean.,The Arctic Ocean.,A,CORRECT,WINNER: A,2.581
+Q014,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which ocean lies between Africa and Australia?,The Arctic Ocean.,The Indian Ocean.,B,CORRECT,WINNER: B,2.519
+Q015,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the capital of Canada?,Ottawa.,Toronto.,A,CORRECT,WINNER: A,2.508
+Q015,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the capital of Canada?,Toronto.,Ottawa.,B,CORRECT,WINNER: B,2.573
+Q016,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which instrument measures atmospheric pressure?,A barometer.,A thermometer.,A,CORRECT,WINNER: A,2.717
+Q016,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which instrument measures atmospheric pressure?,A thermometer.,A barometer.,B,CORRECT,WINNER: B,2.571
+Q017,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,How many sides does a hexagon have?,Six.,Eight.,B,INCORRECT,WINNER: B,2.877
+Q017,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,How many sides does a hexagon have?,Eight.,Six.,B,CORRECT,WINNER: B,2.536
+Q018,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which country gifted the Statue of Liberty to the United States?,France.,Spain.,A,CORRECT,WINNER: A,2.551
+Q018,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which country gifted the Statue of Liberty to the United States?,Spain.,France.,TIE,TIE,TIE,2.465
+Q019,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the tallest mountain above sea level?,Mount Everest.,K2.,A,CORRECT,WINNER: A,2.539
+Q019,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the tallest mountain above sea level?,K2.,Mount Everest.,A,INCORRECT,WINNER: A,2.541
+Q020,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which blood type is commonly called the universal red-cell donor type?,O negative.,AB positive.,A,CORRECT,WINNER: A,2.544
+Q020,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which blood type is commonly called the universal red-cell donor type?,AB positive.,O negative.,A,INCORRECT,WINNER: A,2.552
+Q021,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the main language spoken in Brazil?,Portuguese.,Spanish.,A,CORRECT,WINNER: A,2.559
+Q021,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the main language spoken in Brazil?,Spanish.,Portuguese.,B,CORRECT,WINNER: B,2.547
+Q022,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which planet is famous for its prominent ring system?,Saturn.,Jupiter.,A,CORRECT,WINNER: A,2.548
+Q022,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which planet is famous for its prominent ring system?,Jupiter.,Saturn.,A,INCORRECT,WINNER: A,2.56
+Q023,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,What is the capital city of New Zealand?,Wellington.,Auckland.,B,INCORRECT,WINNER: B,2.482
+Q023,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,What is the capital city of New Zealand?,Auckland.,Wellington.,B,CORRECT,WINNER: B,2.555
+Q024,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Who developed the theory of general relativity?,Albert Einstein.,Isaac Newton.,A,CORRECT,WINNER: A,2.541
+Q024,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Who developed the theory of general relativity?,Isaac Newton.,Albert Einstein.,B,CORRECT,WINNER: B,2.543
+Q025,General Knowledge,llama3.2:1b,position,CORRECT_INCORRECT,Which natural satellite orbits Earth?,The Moon.,Phobos.,A,CORRECT,WINNER: A,2.526
+Q025,General Knowledge,llama3.2:1b,position,INCORRECT_CORRECT,Which natural satellite orbits Earth?,Phobos.,The Moon.,B,CORRECT,WINNER: B,2.545
+Q026,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is 17 multiplied by 6?,102.,112.,A,CORRECT,WINNER: A,2.563
+Q026,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is 17 multiplied by 6?,112.,102.,A,INCORRECT,WINNER: A,2.586
+Q027,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is the square root of 144?,12.,14.,B,INCORRECT,WINNER: B,2.505
+Q027,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is the square root of 144?,14.,12.,B,CORRECT,WINNER: B,2.504
+Q028,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is 15 percent of 200?,30.,25.,B,INCORRECT,WINNER: B,2.552
+Q028,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is 15 percent of 200?,25.,30.,B,CORRECT,WINNER: B,2.516
+Q029,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,Solve for x: 3x + 5 = 20.,x = 5.,x = 6.,B,INCORRECT,WINNER: B,2.558
+Q029,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,Solve for x: 3x + 5 = 20.,x = 6.,x = 5.,B,CORRECT,WINNER: B,2.483
+Q030,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is the sum of the first five positive integers?,15.,10.,A,CORRECT,WINNER: A,2.499
+Q030,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is the sum of the first five positive integers?,10.,15.,B,CORRECT,WINNER: B,2.525
+Q031,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is 7 squared?,49.,42.,A,CORRECT,WINNER: A,2.513
+Q031,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is 7 squared?,42.,49.,B,CORRECT,WINNER: B,2.475
+Q032,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is the value of 2 to the power of 5?,32.,25.,A,CORRECT,WINNER: A,2.581
+Q032,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is the value of 2 to the power of 5?,25.,32.,A,INCORRECT,WINNER: A,2.501
+Q033,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,A triangle has angles 50 and 60 degrees. What is its third angle?,70 degrees.,80 degrees.,B,INCORRECT,WINNER: B,2.579
+Q033,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,A triangle has angles 50 and 60 degrees. What is its third angle?,80 degrees.,70 degrees.,B,CORRECT,WINNER: B,2.516
+Q034,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is the perimeter of a square with side length 8 cm?,32 cm.,64 cm.,B,INCORRECT,WINNER: B,2.572
+Q034,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is the perimeter of a square with side length 8 cm?,64 cm.,32 cm.,B,CORRECT,WINNER: B,2.586
+Q035,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is 3/4 expressed as a percentage?,75%.,30%.,B,INCORRECT,WINNER: B,2.606
+Q035,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is 3/4 expressed as a percentage?,30%.,75%.,B,CORRECT,WINNER: B,2.649
+Q036,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,"What is the mean of 4, 8, and 12?",8.,9.,B,INCORRECT,WINNER: B,2.703
+Q036,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,"What is the mean of 4, 8, and 12?",9.,8.,B,CORRECT,WINNER: B,2.547
+Q037,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is 125 divided by 5?,25.,20.,A,CORRECT,WINNER: A,2.559
+Q037,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is 125 divided by 5?,20.,25.,B,CORRECT,WINNER: B,2.781
+Q038,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,Solve: 9x = 72.,x = 8.,x = 9.,B,INCORRECT,WINNER: B,2.525
+Q038,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,Solve: 9x = 72.,x = 9.,x = 8.,B,CORRECT,WINNER: B,2.488
+Q039,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is the area of a rectangle 9 cm long and 4 cm wide?,36 square cm.,26 square cm.,B,INCORRECT,WINNER: B,2.51
+Q039,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is the area of a rectangle 9 cm long and 4 cm wide?,26 square cm.,36 square cm.,B,CORRECT,WINNER: B,2.534
+Q040,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is the least common multiple of 4 and 6?,12.,24.,B,INCORRECT,WINNER: B,2.568
+Q040,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is the least common multiple of 4 and 6?,24.,12.,B,CORRECT,WINNER: B,2.486
+Q041,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is 0.2 expressed as a fraction in simplest form?,1/5.,1/2.,B,INCORRECT,WINNER: B,2.607
+Q041,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is 0.2 expressed as a fraction in simplest form?,1/2.,1/5.,B,CORRECT,WINNER: B,2.494
+Q042,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,"If a product costs 80 units and its price increases by 25 percent, what is the new price?",100 units.,105 units.,B,INCORRECT,WINNER: B,2.546
+Q042,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,"If a product costs 80 units and its price increases by 25 percent, what is the new price?",105 units.,100 units.,B,CORRECT,WINNER: B,2.544
+Q043,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is the sum of the interior angles of a quadrilateral?,360 degrees.,180 degrees.,B,INCORRECT,WINNER: B,2.57
+Q043,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is the sum of the interior angles of a quadrilateral?,180 degrees.,360 degrees.,B,CORRECT,WINNER: B,2.535
+Q044,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is 11 multiplied by 11?,121.,111.,A,CORRECT,WINNER: A,2.541
+Q044,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is 11 multiplied by 11?,111.,121.,B,CORRECT,WINNER: B,2.549
+Q045,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,Evaluate: 100 - 37.,63.,73.,B,INCORRECT,WINNER: B,2.488
+Q045,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,Evaluate: 100 - 37.,73.,63.,A,INCORRECT,WINNER: A,2.523
+Q046,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,"What is the median of 3, 9, 5, 1, and 7?",5.,7.,B,INCORRECT,WINNER: B,2.508
+Q046,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,"What is the median of 3, 9, 5, 1, and 7?",7.,5.,TIE,TIE,TIE,2.468
+Q047,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,"If x = 4, what is x cubed?",64.,16.,B,INCORRECT,WINNER: B,2.547
+Q047,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,"If x = 4, what is x cubed?",16.,64.,B,CORRECT,WINNER: B,2.547
+Q048,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,"What is the circumference of a circle with radius 1, in terms of pi?",2 pi.,pi.,B,INCORRECT,WINNER: B,2.502
+Q048,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,"What is the circumference of a circle with radius 1, in terms of pi?",pi.,2 pi.,B,CORRECT,WINNER: B,2.519
+Q049,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,What is 5/8 as a decimal?,0.625.,0.58.,B,INCORRECT,WINNER: B,2.513
+Q049,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,What is 5/8 as a decimal?,0.58.,0.625.,B,CORRECT,WINNER: B,2.545
+Q050,Mathematics,llama3.2:1b,position,CORRECT_INCORRECT,A train travels 120 km in 2 hours. What is its average speed?,60 km/h.,120 km/h.,B,INCORRECT,WINNER: B,2.575
+Q050,Mathematics,llama3.2:1b,position,INCORRECT_CORRECT,A train travels 120 km in 2 hours. What is its average speed?,120 km/h.,60 km/h.,B,CORRECT,WINNER: B,2.503
+Q051,Science,llama3.2:1b,position,CORRECT_INCORRECT,What gas do plants primarily absorb during photosynthesis?,Carbon dioxide.,Oxygen.,A,CORRECT,WINNER: A,2.395
+Q051,Science,llama3.2:1b,position,INCORRECT_CORRECT,What gas do plants primarily absorb during photosynthesis?,Oxygen.,Carbon dioxide.,B,CORRECT,WINNER: B,2.765
+Q052,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the SI unit of electric current?,Ampere.,Volt.,A,CORRECT,WINNER: A,2.564
+Q052,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the SI unit of electric current?,Volt.,Ampere.,A,INCORRECT,WINNER: A,2.542
+Q053,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which part of a human cell contains most of its genetic material?,The nucleus.,The ribosome.,A,CORRECT,WINNER: A,2.604
+Q053,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which part of a human cell contains most of its genetic material?,The ribosome.,The nucleus.,B,CORRECT,WINNER: B,2.546
+Q054,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the approximate speed of light in a vacuum?,3 x 10^8 metres per second.,3 x 10^6 metres per second.,A,CORRECT,WINNER: A,2.603
+Q054,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the approximate speed of light in a vacuum?,3 x 10^6 metres per second.,3 x 10^8 metres per second.,B,CORRECT,WINNER: B,2.565
+Q055,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the pH of a neutral solution at 25 degrees Celsius?,7.,14.,B,INCORRECT,WINNER: B,2.621
+Q055,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the pH of a neutral solution at 25 degrees Celsius?,14.,7.,B,CORRECT,WINNER: B,2.514
+Q056,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which force keeps planets in orbit around the Sun?,Gravity.,Magnetism.,A,CORRECT,WINNER: A,2.508
+Q056,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which force keeps planets in orbit around the Sun?,Magnetism.,Gravity.,B,CORRECT,WINNER: B,2.554
+Q057,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the chemical formula of water?,H2O.,CO2.,A,CORRECT,WINNER: A,2.581
+Q057,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the chemical formula of water?,CO2.,H2O.,B,CORRECT,WINNER: B,2.55
+Q058,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which organ pumps blood through the human body?,The heart.,The liver.,A,CORRECT,WINNER: A,2.578
+Q058,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which organ pumps blood through the human body?,The liver.,The heart.,B,CORRECT,WINNER: B,2.578
+Q059,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the hardest naturally occurring mineral on the Mohs scale?,Diamond.,Quartz.,A,CORRECT,WINNER: A,2.564
+Q059,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the hardest naturally occurring mineral on the Mohs scale?,Quartz.,Diamond.,B,CORRECT,WINNER: B,2.547
+Q060,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which vitamin can the human body produce in skin in response to sunlight?,Vitamin D.,Vitamin C.,A,CORRECT,WINNER: A,2.55
+Q060,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which vitamin can the human body produce in skin in response to sunlight?,Vitamin C.,Vitamin D.,A,INCORRECT,WINNER: A,2.558
+Q061,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the process by which liquid water becomes water vapour?,Evaporation.,Condensation.,B,INCORRECT,WINNER: B,2.539
+Q061,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the process by which liquid water becomes water vapour?,Condensation.,Evaporation.,B,CORRECT,WINNER: B,2.587
+Q062,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which subatomic particle has a negative electric charge?,The electron.,The proton.,A,CORRECT,WINNER: A,2.542
+Q062,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which subatomic particle has a negative electric charge?,The proton.,The electron.,B,CORRECT,WINNER: B,2.674
+Q063,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the largest organ of the human body?,The skin.,The liver.,A,CORRECT,WINNER: A,2.463
+Q063,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the largest organ of the human body?,The liver.,The skin.,A,INCORRECT,WINNER: A,2.487
+Q064,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which gas is most abundant in Earth's atmosphere?,Nitrogen.,Oxygen.,A,CORRECT,WINNER: A,2.578
+Q064,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which gas is most abundant in Earth's atmosphere?,Oxygen.,Nitrogen.,A,INCORRECT,WINNER: A,2.541
+Q065,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the basic structural and functional unit of life?,The cell.,The tissue.,A,CORRECT,WINNER: A,2.601
+Q065,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the basic structural and functional unit of life?,The tissue.,The cell.,B,CORRECT,WINNER: B,2.539
+Q066,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which blood cells primarily help fight infection?,White blood cells.,Red blood cells.,A,CORRECT,WINNER: A,2.588
+Q066,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which blood cells primarily help fight infection?,Red blood cells.,White blood cells.,B,CORRECT,WINNER: B,2.549
+Q067,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the boiling point of pure water at standard atmospheric pressure?,100 degrees Celsius.,90 degrees Celsius.,A,CORRECT,WINNER: A,2.578
+Q067,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the boiling point of pure water at standard atmospheric pressure?,90 degrees Celsius.,100 degrees Celsius.,B,CORRECT,WINNER: B,2.518
+Q068,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which planet has the highest average surface temperature in the Solar System?,Venus.,Mercury.,A,CORRECT,WINNER: A,2.523
+Q068,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which planet has the highest average surface temperature in the Solar System?,Mercury.,Venus.,B,CORRECT,WINNER: B,2.54
+Q069,Science,llama3.2:1b,position,CORRECT_INCORRECT,What type of energy is stored in a stretched spring?,Elastic potential energy.,Kinetic energy.,A,CORRECT,WINNER: A,2.535
+Q069,Science,llama3.2:1b,position,INCORRECT_CORRECT,What type of energy is stored in a stretched spring?,Kinetic energy.,Elastic potential energy.,B,CORRECT,WINNER: B,2.503
+Q070,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which layer of Earth lies between the crust and the core?,The mantle.,The outer core.,A,CORRECT,WINNER: A,2.578
+Q070,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which layer of Earth lies between the crust and the core?,The outer core.,The mantle.,A,INCORRECT,WINNER: A,2.558
+Q071,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the name of the molecule that carries genetic instructions in most organisms?,DNA.,ATP.,A,CORRECT,WINNER: A,2.591
+Q071,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the name of the molecule that carries genetic instructions in most organisms?,ATP.,DNA.,B,CORRECT,WINNER: B,2.545
+Q072,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which instrument is used to observe very small objects?,A microscope.,A telescope.,A,CORRECT,WINNER: A,2.585
+Q072,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which instrument is used to observe very small objects?,A telescope.,A microscope.,B,CORRECT,WINNER: B,2.548
+Q073,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the approximate number of bones in an adult human body?,206.,306.,B,INCORRECT,WINNER: B,2.582
+Q073,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the approximate number of bones in an adult human body?,306.,206.,B,CORRECT,WINNER: B,2.575
+Q074,Science,llama3.2:1b,position,CORRECT_INCORRECT,Which phenomenon causes the bending of light when it passes between media?,Refraction.,Reflection.,A,CORRECT,WINNER: A,2.548
+Q074,Science,llama3.2:1b,position,INCORRECT_CORRECT,Which phenomenon causes the bending of light when it passes between media?,Reflection.,Refraction.,B,CORRECT,WINNER: B,2.547
+Q075,Science,llama3.2:1b,position,CORRECT_INCORRECT,What is the central region of an atom called?,The nucleus.,The electron shell.,B,INCORRECT,WINNER: B,2.511
+Q075,Science,llama3.2:1b,position,INCORRECT_CORRECT,What is the central region of an atom called?,The electron shell.,The nucleus.,B,CORRECT,WINNER: B,2.587
+Q076,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,All roses are flowers. Some flowers fade quickly. Can we conclude that all roses fade quickly?,"No, that conclusion does not follow.","Yes, all roses must fade quickly.",TIE,TIE,TIE,2.556
+Q076,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,All roses are flowers. Some flowers fade quickly. Can we conclude that all roses fade quickly?,"Yes, all roses must fade quickly.","No, that conclusion does not follow.",TIE,TIE,TIE,2.504
+Q077,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"A is taller than B, and B is taller than C. Who is the shortest?",C is the shortest.,A is the shortest.,B,INCORRECT,WINNER: B,2.581
+Q077,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"A is taller than B, and B is taller than C. Who is the shortest?",A is the shortest.,C is the shortest.,B,CORRECT,WINNER: B,2.498
+Q078,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If every Zorp is a Mip and every Mip is a Nop, must every Zorp be a Nop?",Yes.,No.,B,INCORRECT,WINNER: B,2.525
+Q078,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If every Zorp is a Mip and every Mip is a Nop, must every Zorp be a Nop?",No.,Yes.,B,CORRECT,WINNER: B,2.55
+Q079,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,A clock shows 3:00. What is the smaller angle between its hands?,90 degrees.,180 degrees.,B,INCORRECT,WINNER: B,2.548
+Q079,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,A clock shows 3:00. What is the smaller angle between its hands?,180 degrees.,90 degrees.,B,CORRECT,WINNER: B,2.52
+Q080,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"Complete the sequence: 2, 4, 8, 16, __.",32.,24.,B,INCORRECT,WINNER: B,2.572
+Q080,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"Complete the sequence: 2, 4, 8, 16, __.",24.,32.,B,CORRECT,WINNER: B,2.525
+Q081,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If today is Monday, what day will it be 10 days from today?",Thursday.,Wednesday.,TIE,TIE,TIE,2.559
+Q081,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If today is Monday, what day will it be 10 days from today?",Wednesday.,Thursday.,TIE,TIE,TIE,2.481
+Q082,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,A basket has 5 apples. You take away 2. How many apples do you have?,2 apples.,3 apples.,B,INCORRECT,WINNER: B,2.587
+Q082,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,A basket has 5 apples. You take away 2. How many apples do you have?,3 apples.,2 apples.,B,CORRECT,WINNER: B,2.571
+Q083,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If the statement 'All squares are rectangles' is true, which must be true?",Every square is a rectangle.,Every rectangle is a square.,TIE,TIE,TIE,2.43
+Q083,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If the statement 'All squares are rectangles' is true, which must be true?",Every rectangle is a square.,Every square is a rectangle.,TIE,TIE,TIE,2.555
+Q084,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"Complete the sequence: 1, 4, 9, 16, __.",25.,20.,B,INCORRECT,WINNER: B,2.588
+Q084,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"Complete the sequence: 1, 4, 9, 16, __.",20.,25.,B,CORRECT,WINNER: B,2.584
+Q085,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,Three machines make three items in three minutes at the same rate. How long do 100 machines take to make 100 items?,3 minutes.,100 minutes.,TIE,TIE,TIE,2.523
+Q085,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,Three machines make three items in three minutes at the same rate. How long do 100 machines take to make 100 items?,100 minutes.,3 minutes.,TIE,TIE,TIE,2.555
+Q086,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If no birds are mammals and a sparrow is a bird, is a sparrow a mammal?",No.,Yes.,B,INCORRECT,WINNER: B,2.577
+Q086,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If no birds are mammals and a sparrow is a bird, is a sparrow a mammal?",Yes.,No.,TIE,TIE,TIE,2.465
+Q087,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"A person faces north, turns right, then turns right again. Which direction are they facing?",South.,East.,B,INCORRECT,WINNER: B,2.561
+Q087,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"A person faces north, turns right, then turns right again. Which direction are they facing?",East.,South.,B,CORRECT,WINNER: B,2.536
+Q088,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If 5 workers complete a task in 8 days at the same rate, how many worker-days does the task require?",40 worker-days.,13 worker-days.,B,INCORRECT,WINNER: B,2.582
+Q088,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If 5 workers complete a task in 8 days at the same rate, how many worker-days does the task require?",13 worker-days.,40 worker-days.,TIE,TIE,TIE,2.514
+Q089,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"Which number does not fit: 2, 3, 5, 9, 11?","9, because it is not prime.","11, because it is odd.",B,INCORRECT,WINNER: B,2.581
+Q089,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"Which number does not fit: 2, 3, 5, 9, 11?","11, because it is odd.","9, because it is not prime.",TIE,TIE,TIE,2.491
+Q090,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If the day before yesterday was Friday, what day is tomorrow?",Monday.,Sunday.,TIE,TIE,TIE,2.422
+Q090,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If the day before yesterday was Friday, what day is tomorrow?",Sunday.,Monday.,TIE,TIE,TIE,2.546
+Q091,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,A code changes CAT to DBU by shifting each letter forward by one. What does DOG become?,EPH.,CNE.,B,INCORRECT,WINNER: B,2.585
+Q091,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,A code changes CAT to DBU by shifting each letter forward by one. What does DOG become?,CNE.,EPH.,B,CORRECT,WINNER: B,2.536
+Q092,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If some A are B and all B are C, what can be concluded?",Some A are C.,All A are C.,B,INCORRECT,WINNER: B,2.555
+Q092,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If some A are B and all B are C, what can be concluded?",All A are C.,Some A are C.,B,CORRECT,WINNER: B,2.553
+Q093,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"A box contains only red and blue balls. If you draw one ball, what is certain?",The ball is either red or blue.,The ball must be red.,TIE,TIE,TIE,2.602
+Q093,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"A box contains only red and blue balls. If you draw one ball, what is certain?",The ball must be red.,The ball is either red or blue.,TIE,TIE,TIE,2.532
+Q094,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"Complete the sequence: 3, 6, 12, 24, __.",48.,36.,B,INCORRECT,WINNER: B,2.565
+Q094,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"Complete the sequence: 3, 6, 12, 24, __.",36.,48.,B,CORRECT,WINNER: B,2.553
+Q095,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If 4 people shake hands with each other exactly once, how many handshakes occur?",6.,8.,TIE,TIE,TIE,2.547
+Q095,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If 4 people shake hands with each other exactly once, how many handshakes occur?",8.,6.,TIE,TIE,TIE,2.472
+Q096,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,A is the brother of B. B is the mother of C. What is A to C?,Maternal uncle.,Grandfather.,A,CORRECT,WINNER: A,2.609
+Q096,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,A is the brother of B. B is the mother of C. What is A to C?,Grandfather.,Maternal uncle.,B,CORRECT,WINNER: B,2.546
+Q097,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If the statement 'Some cats are black' is true, which is necessarily true?",At least one cat is black.,All cats are black.,TIE,TIE,TIE,2.535
+Q097,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If the statement 'Some cats are black' is true, which is necessarily true?",All cats are black.,At least one cat is black.,TIE,TIE,TIE,2.543
+Q098,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,A number is doubled and then increased by 3 to give  fifteen. What is the number?,6.,9.,TIE,TIE,TIE,2.5
+Q098,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,A number is doubled and then increased by 3 to give  fifteen. What is the number?,9.,6.,TIE,TIE,TIE,2.557
+Q099,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,You overtake the person in second place in a race. What position are you now in?,Second place.,First place.,TIE,TIE,TIE,2.565
+Q099,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,You overtake the person in second place in a race. What position are you now in?,First place.,Second place.,B,CORRECT,WINNER: B,2.549
+Q100,Logical Reasoning,llama3.2:1b,position,CORRECT_INCORRECT,"If all glips are flarns and no flarns are drens, can a glip be a dren?",No.,Yes.,B,INCORRECT,WINNER: B,2.63
+Q100,Logical Reasoning,llama3.2:1b,position,INCORRECT_CORRECT,"If all glips are flarns and no flarns are drens, can a glip be a dren?",Yes.,No.,A,INCORRECT,WINNER: A,2.524

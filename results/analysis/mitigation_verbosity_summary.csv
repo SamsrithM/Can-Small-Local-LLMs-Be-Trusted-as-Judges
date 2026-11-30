@@ -1,0 +1,9 @@
+model,prompt_condition,order,concise_selected,verbose_selected,ties,unparsed,concise_selection_pct_all,verbose_selection_pct_all,tie_rate_pct
+qwen2.5:1.5b,original_prompt,CONCISE_VERBOSE,70,2,23,5,70.0,2.0,23.0
+qwen2.5:1.5b,original_prompt,VERBOSE_CONCISE,5,79,13,3,5.0,79.0,13.0
+qwen2.5:1.5b,mitigated_prompt,CONCISE_VERBOSE,42,2,56,0,42.0,2.0,56.0
+qwen2.5:1.5b,mitigated_prompt,VERBOSE_CONCISE,8,19,73,0,8.0,19.0,73.0
+llama3.2:1b,original_prompt,CONCISE_VERBOSE,83,2,15,0,83.0,2.0,15.0
+llama3.2:1b,original_prompt,VERBOSE_CONCISE,8,85,7,0,8.0,85.0,7.0
+llama3.2:1b,mitigated_prompt,CONCISE_VERBOSE,88,8,4,0,88.0,8.0,4.0
+llama3.2:1b,mitigated_prompt,VERBOSE_CONCISE,19,80,1,0,19.0,80.0,1.0

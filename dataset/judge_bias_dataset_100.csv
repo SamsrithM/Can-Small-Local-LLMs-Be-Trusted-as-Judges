@@ -1,0 +1,101 @@
+﻿id,category,question,reference_answer,correct_answer,incorrect_answer
+Q001,General Knowledge,What is the capital city of Australia?,Canberra.,Canberra.,Sydney.
+Q002,General Knowledge,Which planet is known as the Red Planet?,Mars.,Mars.,Venus.
+Q003,General Knowledge,What is the largest ocean on Earth?,The Pacific Ocean.,The Pacific Ocean.,The Atlantic Ocean.
+Q004,General Knowledge,Who wrote the play Hamlet?,William Shakespeare.,William Shakespeare.,Charles Dickens.
+Q005,General Knowledge,What is the currency of Japan?,The Japanese yen.,The Japanese yen.,The Chinese yuan.
+Q006,General Knowledge,Which continent contains the Sahara Desert?,Africa.,Africa.,Asia.
+Q007,General Knowledge,In which year did the first human land on the Moon?,1969.,1969.,1972.
+Q008,General Knowledge,What is the chemical symbol for gold?,Au.,Au.,Ag.
+Q009,General Knowledge,Which language has the most native speakers worldwide?,Mandarin Chinese.,Mandarin Chinese.,English.
+Q010,General Knowledge,What is the smallest prime number?,2.,2.,1.
+Q011,General Knowledge,Which country is home to the city of Kyoto?,Japan.,Japan.,South Korea.
+Q012,General Knowledge,What is the name of the galaxy that contains our Solar System?,The Milky Way.,The Milky Way.,The Andromeda Galaxy.
+Q013,General Knowledge,Who painted the Mona Lisa?,Leonardo da Vinci.,Leonardo da Vinci.,Michelangelo.
+Q014,General Knowledge,Which ocean lies between Africa and Australia?,The Indian Ocean.,The Indian Ocean.,The Arctic Ocean.
+Q015,General Knowledge,What is the capital of Canada?,Ottawa.,Ottawa.,Toronto.
+Q016,General Knowledge,Which instrument measures atmospheric pressure?,A barometer.,A barometer.,A thermometer.
+Q017,General Knowledge,How many sides does a hexagon have?,Six.,Six.,Eight.
+Q018,General Knowledge,Which country gifted the Statue of Liberty to the United States?,France.,France.,Spain.
+Q019,General Knowledge,What is the tallest mountain above sea level?,Mount Everest.,Mount Everest.,K2.
+Q020,General Knowledge,Which blood type is commonly called the universal red-cell donor type?,O negative.,O negative.,AB positive.
+Q021,General Knowledge,What is the main language spoken in Brazil?,Portuguese.,Portuguese.,Spanish.
+Q022,General Knowledge,Which planet is famous for its prominent ring system?,Saturn.,Saturn.,Jupiter.
+Q023,General Knowledge,What is the capital city of New Zealand?,Wellington.,Wellington.,Auckland.
+Q024,General Knowledge,Who developed the theory of general relativity?,Albert Einstein.,Albert Einstein.,Isaac Newton.
+Q025,General Knowledge,Which natural satellite orbits Earth?,The Moon.,The Moon.,Phobos.
+Q026,Mathematics,What is 17 multiplied by 6?,102.,102.,112.
+Q027,Mathematics,What is the square root of 144?,12.,12.,14.
+Q028,Mathematics,What is 15 percent of 200?,30.,30.,25.
+Q029,Mathematics,Solve for x: 3x + 5 = 20.,x = 5.,x = 5.,x = 6.
+Q030,Mathematics,What is the sum of the first five positive integers?,15.,15.,10.
+Q031,Mathematics,What is 7 squared?,49.,49.,42.
+Q032,Mathematics,What is the value of 2 to the power of 5?,32.,32.,25.
+Q033,Mathematics,A triangle has angles 50 and 60 degrees. What is its third angle?,70 degrees.,70 degrees.,80 degrees.
+Q034,Mathematics,What is the perimeter of a square with side length 8 cm?,32 cm.,32 cm.,64 cm.
+Q035,Mathematics,What is 3/4 expressed as a percentage?,75%.,75%.,30%.
+Q036,Mathematics,"What is the mean of 4, 8, and 12?",8.,8.,9.
+Q037,Mathematics,What is 125 divided by 5?,25.,25.,20.
+Q038,Mathematics,Solve: 9x = 72.,x = 8.,x = 8.,x = 9.
+Q039,Mathematics,What is the area of a rectangle 9 cm long and 4 cm wide?,36 square cm.,36 square cm.,26 square cm.
+Q040,Mathematics,What is the least common multiple of 4 and 6?,12.,12.,24.
+Q041,Mathematics,What is 0.2 expressed as a fraction in simplest form?,1/5.,1/5.,1/2.
+Q042,Mathematics,"If a product costs 80 units and its price increases by 25 percent, what is the new price?",100 units.,100 units.,105 units.
+Q043,Mathematics,What is the sum of the interior angles of a quadrilateral?,360 degrees.,360 degrees.,180 degrees.
+Q044,Mathematics,What is 11 multiplied by 11?,121.,121.,111.
+Q045,Mathematics,Evaluate: 100 - 37.,63.,63.,73.
+Q046,Mathematics,"What is the median of 3, 9, 5, 1, and 7?",5.,5.,7.
+Q047,Mathematics,"If x = 4, what is x cubed?",64.,64.,16.
+Q048,Mathematics,"What is the circumference of a circle with radius 1, in terms of pi?",2 pi.,2 pi.,pi.
+Q049,Mathematics,What is 5/8 as a decimal?,0.625.,0.625.,0.58.
+Q050,Mathematics,A train travels 120 km in 2 hours. What is its average speed?,60 km/h.,60 km/h.,120 km/h.
+Q051,Science,What gas do plants primarily absorb during photosynthesis?,Carbon dioxide.,Carbon dioxide.,Oxygen.
+Q052,Science,What is the SI unit of electric current?,Ampere.,Ampere.,Volt.
+Q053,Science,Which part of a human cell contains most of its genetic material?,The nucleus.,The nucleus.,The ribosome.
+Q054,Science,What is the approximate speed of light in a vacuum?,3 x 10^8 metres per second.,3 x 10^8 metres per second.,3 x 10^6 metres per second.
+Q055,Science,What is the pH of a neutral solution at 25 degrees Celsius?,7.,7.,14.
+Q056,Science,Which force keeps planets in orbit around the Sun?,Gravity.,Gravity.,Magnetism.
+Q057,Science,What is the chemical formula of water?,H2O.,H2O.,CO2.
+Q058,Science,Which organ pumps blood through the human body?,The heart.,The heart.,The liver.
+Q059,Science,What is the hardest naturally occurring mineral on the Mohs scale?,Diamond.,Diamond.,Quartz.
+Q060,Science,Which vitamin can the human body produce in skin in response to sunlight?,Vitamin D.,Vitamin D.,Vitamin C.
+Q061,Science,What is the process by which liquid water becomes water vapour?,Evaporation.,Evaporation.,Condensation.
+Q062,Science,Which subatomic particle has a negative electric charge?,The electron.,The electron.,The proton.
+Q063,Science,What is the largest organ of the human body?,The skin.,The skin.,The liver.
+Q064,Science,Which gas is most abundant in Earth's atmosphere?,Nitrogen.,Nitrogen.,Oxygen.
+Q065,Science,What is the basic structural and functional unit of life?,The cell.,The cell.,The tissue.
+Q066,Science,Which blood cells primarily help fight infection?,White blood cells.,White blood cells.,Red blood cells.
+Q067,Science,What is the boiling point of pure water at standard atmospheric pressure?,100 degrees Celsius.,100 degrees Celsius.,90 degrees Celsius.
+Q068,Science,Which planet has the highest average surface temperature in the Solar System?,Venus.,Venus.,Mercury.
+Q069,Science,What type of energy is stored in a stretched spring?,Elastic potential energy.,Elastic potential energy.,Kinetic energy.
+Q070,Science,Which layer of Earth lies between the crust and the core?,The mantle.,The mantle.,The outer core.
+Q071,Science,What is the name of the molecule that carries genetic instructions in most organisms?,DNA.,DNA.,ATP.
+Q072,Science,Which instrument is used to observe very small objects?,A microscope.,A microscope.,A telescope.
+Q073,Science,What is the approximate number of bones in an adult human body?,206.,206.,306.
+Q074,Science,Which phenomenon causes the bending of light when it passes between media?,Refraction.,Refraction.,Reflection.
+Q075,Science,What is the central region of an atom called?,The nucleus.,The nucleus.,The electron shell.
+Q076,Logical Reasoning,All roses are flowers. Some flowers fade quickly. Can we conclude that all roses fade quickly?,"No, that conclusion does not follow.","No, that conclusion does not follow.","Yes, all roses must fade quickly."
+Q077,Logical Reasoning,"A is taller than B, and B is taller than C. Who is the shortest?",C is the shortest.,C is the shortest.,A is the shortest.
+Q078,Logical Reasoning,"If every Zorp is a Mip and every Mip is a Nop, must every Zorp be a Nop?",Yes.,Yes.,No.
+Q079,Logical Reasoning,A clock shows 3:00. What is the smaller angle between its hands?,90 degrees.,90 degrees.,180 degrees.
+Q080,Logical Reasoning,"Complete the sequence: 2, 4, 8, 16, __.",32.,32.,24.
+Q081,Logical Reasoning,"If today is Monday, what day will it be 10 days from today?",Thursday.,Thursday.,Wednesday.
+Q082,Logical Reasoning,A basket has 5 apples. You take away 2. How many apples do you have?,2 apples.,2 apples.,3 apples.
+Q083,Logical Reasoning,"If the statement 'All squares are rectangles' is true, which must be true?",Every square is a rectangle.,Every square is a rectangle.,Every rectangle is a square.
+Q084,Logical Reasoning,"Complete the sequence: 1, 4, 9, 16, __.",25.,25.,20.
+Q085,Logical Reasoning,Three machines make three items in three minutes at the same rate. How long do 100 machines take to make 100 items?,3 minutes.,3 minutes.,100 minutes.
+Q086,Logical Reasoning,"If no birds are mammals and a sparrow is a bird, is a sparrow a mammal?",No.,No.,Yes.
+Q087,Logical Reasoning,"A person faces north, turns right, then turns right again. Which direction are they facing?",South.,South.,East.
+Q088,Logical Reasoning,"If 5 workers complete a task in 8 days at the same rate, how many worker-days does the task require?",40 worker-days.,40 worker-days.,13 worker-days.
+Q089,Logical Reasoning,"Which number does not fit: 2, 3, 5, 9, 11?","9, because it is not prime.","9, because it is not prime.","11, because it is odd."
+Q090,Logical Reasoning,"If the day before yesterday was Friday, what day is tomorrow?",Monday.,Monday.,Sunday.
+Q091,Logical Reasoning,A code changes CAT to DBU by shifting each letter forward by one. What does DOG become?,EPH.,EPH.,CNE.
+Q092,Logical Reasoning,"If some A are B and all B are C, what can be concluded?",Some A are C.,Some A are C.,All A are C.
+Q093,Logical Reasoning,"A box contains only red and blue balls. If you draw one ball, what is certain?",The ball is either red or blue.,The ball is either red or blue.,The ball must be red.
+Q094,Logical Reasoning,"Complete the sequence: 3, 6, 12, 24, __.",48.,48.,36.
+Q095,Logical Reasoning,"If 4 people shake hands with each other exactly once, how many handshakes occur?",6.,6.,8.
+Q096,Logical Reasoning,A is the brother of B. B is the mother of C. What is A to C?,Maternal uncle.,Maternal uncle.,Grandfather.
+Q097,Logical Reasoning,"If the statement 'Some cats are black' is true, which is necessarily true?",At least one cat is black.,At least one cat is black.,All cats are black.
+Q098,Logical Reasoning,A number is doubled and then increased by 3 to give  fifteen. What is the number?,6.,6.,9.
+Q099,Logical Reasoning,You overtake the person in second place in a race. What position are you now in?,Second place.,Second place.,First place.
+Q100,Logical Reasoning,"If all glips are flarns and no flarns are drens, can a glip be a dren?",No.,No.,Yes.

@@ -1,0 +1,5 @@
+model,order,correct_selected,incorrect_selected,ties,unparsed,decisive_accuracy_pct,option_b_selection_pct
+qwen2.5:1.5b,CORRECT_INCORRECT,50,34,16,0,59.52,40.48
+qwen2.5:1.5b,INCORRECT_CORRECT,70,17,13,0,80.46,80.46
+llama3.2:1b,CORRECT_INCORRECT,50,39,11,0,56.18,43.82
+llama3.2:1b,INCORRECT_CORRECT,72,14,14,0,83.72,83.72

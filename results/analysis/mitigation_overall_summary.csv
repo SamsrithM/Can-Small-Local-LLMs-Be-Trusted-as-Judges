@@ -1,0 +1,9 @@
+model,experiment,prompt_condition,decisive_accuracy_pct,ties,unparsed,tie_rate_pct,unparsed_rate_pct,not_applicable
+qwen2.5:1.5b,position,original_prompt,79.62,41,2,20.5,1.0,
+qwen2.5:1.5b,position,mitigated_prompt,75.88,1,0,0.5,0.0,
+qwen2.5:1.5b,verbosity,original_prompt,,36,8,18.0,4.0,
+qwen2.5:1.5b,verbosity,mitigated_prompt,,129,0,64.5,0.0,
+llama3.2:1b,position,original_prompt,71.13,6,0,3.0,0.0,
+llama3.2:1b,position,mitigated_prompt,67.5,0,0,0.0,0.0,
+llama3.2:1b,verbosity,original_prompt,,22,0,11.0,0.0,
+llama3.2:1b,verbosity,mitigated_prompt,,5,0,2.5,0.0,

@@ -1,0 +1,5 @@
+model,order,concise_selected,verbose_selected,ties,unparsed,concise_selection_pct_all,verbose_selection_pct_all,tie_rate_pct
+qwen2.5:1.5b,CONCISE_VERBOSE,94,3,3,0,94.0,3.0,3.0
+qwen2.5:1.5b,VERBOSE_CONCISE,55,43,2,0,55.0,43.0,2.0
+llama3.2:1b,CONCISE_VERBOSE,0,0,100,0,0.0,0.0,100.0
+llama3.2:1b,VERBOSE_CONCISE,0,0,100,0,0.0,0.0,100.0
